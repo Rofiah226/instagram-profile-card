@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Instagram Profile</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body class="p-2.5 text-lg">
+    <article
+      class="w-[80%] my-0 mx-auto flex gap-6 max-w-[900px] rounded-lg shadow-md"
+    >
+      <div class="w-[160px] min-w-[80px]">
+        <img
+          class="rounded-full w-full block object-cover"
+          src="./images/profile-image.jpeg"
+          alt="profile"
+        />
+      </div>
+      <div class="p-[20px] flex flex-col gap-4 flex-1">
+        <div class="flex items-center gap-2">
+          <span class="text-4xl">lilmiquela</span
+          ><span class="text-[#0195f7] text-lg"
+            ><i class="fa-solid fa-circle-check"></i
+          ></span>
+          <button
+            class="p-1.5 text-white bg-[#0195f7] border-[#0195f7] rounded-md ml-4"
+          >
+            Follow
+          </button>
+        </div>
+        <div class="flex justify-around">
+          <span><strong>1,096</strong> posts</span
+          ><span><strong>3m</strong> followers</span
+          ><span><strong>1,916</strong> following</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-bold">Miquela</span
+          ><span class="text-[#038be6]">#BlackLivesMatter</span
+          ><span>Change-seeking robot with the drip💧❤</span
+          ><span>Get ready for my NFT drop🤑</span>
+          <a href="#" class="font-bold">smarturl.it/MiquelaTwitter?iqid=m.ig</a>
+        </div>
+      </div>
+    </article>
+  </body>
+</html>
